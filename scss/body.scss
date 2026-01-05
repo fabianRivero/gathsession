@@ -1,0 +1,29 @@
+@use "variables";
+
+body {
+    background-color: variables.$background;
+    font-family: "poppins", sans-serif;
+
+    .elipses {
+        position: absolute;
+        width: 50%;
+        bottom: 0;
+        right: 0;
+        z-index: -1;
+        
+        .ellipse2 {
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            width: 70%;
+        }
+
+        .ellipse1 {
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            width: 90%;
+        }
+    }
+
+}
